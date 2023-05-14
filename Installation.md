@@ -1,4 +1,4 @@
-# Cypress React Admin - Installation
+## Installation lib
 
 This page provides instructions on how to install Cypress React Admin in your project.
 
