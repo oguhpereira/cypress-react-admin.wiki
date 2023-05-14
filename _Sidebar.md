@@ -1,7 +1,7 @@
 ## Sidebar
 
-* [Installation](#installation)
-* [Configuration](#configuration)
+* [Installation](/installation)
+* [Configuration](/configuration)
 * [Writing Tests](#writing-tests)
 * [API Reference](#api-reference)
 
