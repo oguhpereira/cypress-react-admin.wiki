@@ -2,7 +2,7 @@
 
 * [Installation](https://github.com/oguhpereira/cypress-react-admin/wiki/Installation)
 * [API Reference](https://github.com/oguhpereira/cypress-react-admin/wiki/API-Reference)
-* [Writing Tests](https://github.com/oguhpereira/cypress-react-admin/wiki/Writing Tests)
+* [Writing Tests](https://github.com/oguhpereira/cypress-react-admin/wiki/Writing-Tests)
 
 ## Installation
 
