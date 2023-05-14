@@ -1,9 +1,8 @@
 ## Sidebar
 
 * [Installation](https://github.com/oguhpereira/cypress-react-admin/wiki/Installation)
-* [Configuration](/configuration)
-* [Writing Tests](#writing-tests)
-* [API Reference](#api-reference)
+* [API Reference](https://github.com/oguhpereira/cypress-react-admin/wiki/API-Reference)
+* [Writing Tests](https://github.com/oguhpereira/cypress-react-admin/wiki/Writing Tests)
 
 ## Installation
 
