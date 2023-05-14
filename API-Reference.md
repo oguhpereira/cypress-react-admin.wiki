@@ -1,5 +1,4 @@
-## API Reference
-
+## Commands documentation
 This section provides an overview of the custom commands and utilities provided by Cypress React Admin.
 
 ### `getColumnBySource(source, type)`
