@@ -4,10 +4,10 @@ Welcome to the wiki for Cypress React Admin! This wiki serves as a documentation
 
 ## Getting Started
 
-1. [Installation](https://github.com/oguhpereira/cypress-react-admin/wiki/Installation): Learn how to install Cypress React Admin in your project.
-2. [Configuration](https://github.com/oguhpereira/cypress-react-admin/wiki/Configuration): Configure Cypress React Admin to work with your React Admin application.
+1. [Installation](https://github.com/oguhpereira/cypress-react-admin/wiki/Installation): Learn how to install Cypress React Admin in your project and  configure Cypress React Admin to work with your React Admin application.
+2. [API Reference](https://github.com/oguhpereira/cypress-react-admin/wiki/API-Reference): Explore the available custom commands and utilities provided by Cypress React Admin.
 3. [Writing Tests](https://github.com/oguhpereira/cypress-react-admin/wiki/Writing-Tests): Understand how to write tests using Cypress React Admin's custom commands.
-4. [API Reference](https://github.com/oguhpereira/cypress-react-admin/wiki/API-Reference): Explore the available custom commands and utilities provided by Cypress React Admin.
+
 
 ## Contributing
 
